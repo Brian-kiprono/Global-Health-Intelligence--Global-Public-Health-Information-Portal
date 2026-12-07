@@ -1,0 +1,6 @@
+{
+  "name": "Global Health Intelligence",
+  "description": "An independent international public health intelligence, statistics, country profiles, research library, and epidemiological monitoring platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

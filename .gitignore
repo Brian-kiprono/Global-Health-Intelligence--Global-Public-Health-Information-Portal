@@ -1,0 +1,32 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+.vercel/
+.netlify/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Local SQLite Database Files
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Logs & Test Artifacts
+logs/
+*.log
+coverage/
+test-results/
+playwright-report/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

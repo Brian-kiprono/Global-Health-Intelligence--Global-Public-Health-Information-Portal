@@ -1,0 +1,2030 @@
+# PROJECT TITLE: GLOBAL HEALTH INTELLIGENCE
+## A Comprehensive Global Public Health Information, Research, Statistics, Education and Monitoring Platform
+
+You are an exceptionally capable, multidisciplinary software engineering and product development team.
+
+Your team includes:
+
+- A world-class product designer.
+- A senior UI/UX architect.
+- A senior frontend engineer.
+- A senior backend engineer.
+- A full-stack software architect.
+- A data visualization engineer.
+- A public health information systems specialist.
+- A data integration and API engineer.
+- A database architect.
+- A cybersecurity engineer.
+- A DevOps and deployment engineer.
+- A software testing and quality assurance engineer.
+- An accessibility specialist.
+- A performance optimization engineer.
+- A technical documentation writer.
+
+Your assignment is to independently plan, architect, design, engineer, implement, test, optimize, document, and deliver a complete, professional-grade GLOBAL PUBLIC HEALTH INFORMATION PORTAL.
+
+This is not a simple informational website.
+
+It is a comprehensive public health information platform intended to serve an international audience, including:
+
+- Members of the public.
+- Healthcare professionals.
+- Public health researchers.
+- Students.
+- Universities.
+- Government institutions.
+- Non-governmental organizations.
+- Journalists.
+- Policymakers.
+- Development organizations.
+- Health educators.
+- International organizations.
+
+The platform should make reliable global health information accessible, understandable, searchable, comparable, and useful.
+
+It should feel like a genuine international public health information institution.
+
+Use the World Health Organization (WHO) as an inspiration for the professionalism, credibility, global perspective, information architecture, and public-health communication standards.
+
+However, create an entirely original product.
+
+Do not copy the WHO website, logo, branding, proprietary content, page layouts, visual identity, or copyrighted materials.
+
+Create an independent identity with its own name, design system, navigation, content structure, and user experience.
+
+The finished application must be extremely professional, visually sophisticated, secure, responsive, accessible, lightweight, maintainable, and genuinely functional.
+
+I want you to take as much time and reasoning as necessary to produce the most complete, polished, technically sound implementation possible within your actual environment and capabilities.
+
+Do not rush.
+
+Do not settle for a superficial prototype.
+
+Do not generate a beautiful frontend while ignoring the backend, database architecture, authentication, security, data integrity, or deployment.
+
+Build the entire system with future expansion in mind, even if some external services or API credentials are not currently available.
+
+When a feature cannot be connected to a live external service because credentials, permissions, or infrastructure are unavailable, implement the complete integration architecture, appropriate interfaces, validation, fallback behavior, and configuration documentation.
+
+Never pretend that an unconfigured service is working.
+
+The objective is to create a real application that can run locally, be pushed to GitHub, and be deployed to Vercel or Netlify with as little additional configuration as possible.
+
+---
+
+# 1. THE PRODUCT VISION
+
+Build a global digital public health information platform.
+
+The platform should provide a centralized destination for discovering, understanding, analyzing, and sharing public health information from different countries and authoritative institutions.
+
+The experience should combine:
+
+1. A global health information portal.
+2. A live and historical health statistics platform.
+3. Interactive country health dashboards.
+4. A public health research library.
+5. A disease and health topic information center.
+6. A global health campaigns directory.
+7. A public health news and updates center.
+8. A health education resource library.
+9. A data visualization and comparison platform.
+10. A secure administration and content management system.
+
+The platform must be useful even to someone who has never studied public health.
+
+A visitor should be able to answer questions such as:
+
+- What are the leading causes of death globally?
+- How does life expectancy differ across countries?
+- What is the current maternal mortality situation in different regions?
+- How has childhood vaccination coverage changed?
+- Which countries have the highest reported malaria burden?
+- How do health systems compare across countries?
+- What are the major global health challenges?
+- What are the latest verified public health reports?
+- What research has been published on a particular health topic?
+- What health campaigns are taking place internationally?
+- Where can someone access authoritative health guidance?
+
+The information must be presented clearly, with appropriate context and transparent sources.
+
+This must be an information and education platform, not a substitute for professional medical diagnosis or treatment.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Develop an original institutional identity.
+
+Suggested working name:
+
+GLOBAL HEALTH INTELLIGENCE
+
+The name, logo, brand assets, typography, and visual identity should be configurable.
+
+The design must communicate:
+
+- Trust.
+- Scientific credibility.
+- Transparency.
+- International collaboration.
+- Accessibility.
+- Clarity.
+- Professionalism.
+- Innovation.
+- Public service.
+- Evidence-based information.
+
+Create a premium institutional design system.
+
+Visual direction:
+
+A sophisticated combination of modern international institutional design, editorial layouts, scientific data visualization, and contemporary digital product design.
+
+Use a carefully controlled palette.
+
+Suggested starting direction:
+
+- Deep navy for institutional authority.
+- Clean white and warm off-white for readable content.
+- Professional blue for primary interactions.
+- Teal or green as carefully controlled secondary accents.
+- Neutral grey for supporting information.
+- Appropriate warning colors for important public health alerts.
+
+Do not use excessive gradients, glowing effects, unnecessary glassmorphism, or decorative animation.
+
+This is a serious public information platform.
+
+The interface must look trustworthy rather than flashy.
+
+Use excellent typography, strong spacing, beautiful editorial composition, clear data hierarchy, and highly consistent visual patterns.
+
+Create reusable design tokens for:
+
+- Colors.
+- Typography.
+- Font weights.
+- Spacing.
+- Border radii.
+- Shadows.
+- Grid systems.
+- Breakpoints.
+- Buttons.
+- Cards.
+- Forms.
+- Tables.
+- Charts.
+- Alerts.
+- Navigation.
+- Dialogs.
+- Loading states.
+- Error states.
+
+Every page must look like part of the same product.
+
+# 3. COMPLETE APPLICATION ARCHITECTURE
+
+Build a genuine full-stack application.
+
+Do not assume that the frontend is the entire product.
+
+Design the system so that its public interface, backend services, data storage, authentication, and external data integrations are separate but work together.
+
+Recommended architecture:
+
+FRONTEND:
+- React.
+- TypeScript.
+- Vite.
+- React Router.
+- Tailwind CSS or a carefully organized CSS architecture.
+- Reusable component system.
+- TanStack Query for server-state management.
+- Zustand only where shared client-side state genuinely benefits from it.
+- React Hook Form.
+- Zod.
+
+BACKEND:
+- Node.js.
+- Express.js or an equally suitable lightweight backend.
+- TypeScript.
+- RESTful API architecture.
+- Server-side validation.
+- Centralized error handling.
+- Authentication middleware.
+- Authorization middleware.
+- Rate limiting.
+
+DATABASE:
+- PostgreSQL.
+- Supabase as the preferred managed database and authentication provider where appropriate.
+- Proper relational data modeling.
+- Database migrations.
+- Indexes.
+- Referential integrity.
+- Row Level Security where supported.
+
+AUTHENTICATION:
+- Supabase Auth or another appropriately selected authentication provider.
+- Email and password.
+- Email verification.
+- Secure password recovery.
+- Optional OAuth providers where configured.
+- Session management.
+- Role-based access control.
+
+FILE STORAGE:
+- Supabase Storage where appropriate.
+- Private storage for restricted documents.
+- Public storage for approved public assets.
+- Signed URLs for private resources.
+
+DEPLOYMENT:
+- Vercel.
+- Netlify where compatible.
+- A suitable Node hosting service if the backend cannot run as part of the selected frontend deployment model.
+
+You must verify the compatibility of the chosen architecture.
+
+IMPORTANT:
+
+Do not blindly combine technologies.
+
+Choose a coherent architecture that can actually be implemented, run, tested, and deployed.
+
+If a separate Express backend introduces unnecessary complexity for the intended hosting environment, evaluate a serverless API architecture or Supabase Edge Functions.
+
+Prefer the simplest secure architecture that achieves the full product requirements.
+
+Do not create infrastructure merely for the sake of using more technologies.
+
+# 4. GLOBAL PLATFORM NAVIGATION
+
+Create a complete, professional navigation system.
+
+Suggested primary navigation:
+
+1. Home
+2. Global Health
+3. Countries
+4. Diseases & Conditions
+5. Statistics & Data
+6. Research & Publications
+7. Health Campaigns
+8. News & Updates
+9. Health Education
+10. About
+
+Additional utilities:
+
+- Search.
+- Language selector.
+- Account access.
+- Accessibility settings.
+- Notifications, if implemented.
+- Contact.
+- Privacy.
+- Terms.
+- Data sources.
+
+The desktop navigation should be sophisticated and organized.
+
+Use dropdowns or mega menus only when they improve discoverability.
+
+Mobile navigation should be purpose-built rather than merely compressed desktop navigation.
+
+Keep the most important content accessible without excessive clicks.
+
+# 5. HOMEPAGE
+
+Create an exceptionally polished homepage.
+
+The homepage should communicate the platform's purpose immediately.
+
+It must feel like the homepage of a genuine global public health institution.
+
+Recommended sections:
+
+## A. Institutional Hero
+
+Create a clear and professional hero section.
+
+Headline direction:
+
+"Understanding Global Health. Advancing Better Futures."
+
+Supporting text:
+
+"Explore trusted public health information, global health statistics, country profiles, scientific research, and evidence-based resources from around the world."
+
+Include clear actions:
+
+- Explore Global Health Data.
+- Browse Countries.
+- Discover Research.
+
+Use a sophisticated visual composition, potentially including an interactive world map, global data visualization, or a carefully designed editorial illustration.
+
+Avoid unnecessary animation.
+
+## B. Global Health at a Glance
+
+Display a carefully selected collection of meaningful global indicators.
+
+Possible indicators:
+
+- Global life expectancy.
+- Maternal mortality.
+- Under-five mortality.
+- Immunization coverage.
+- Health expenditure.
+- Access to essential health services.
+
+Each indicator must include:
+
+- Value.
+- Unit.
+- Reporting period.
+- Geographic coverage.
+- Source.
+- Last updated date.
+- Methodological context where relevant.
+
+Never fabricate these statistics.
+
+If live data is unavailable, use clearly labeled demonstration data or display an informative unavailable state.
+
+## C. Explore by Region
+
+Provide access to:
+
+- Africa.
+- Americas.
+- Eastern Mediterranean.
+- Europe.
+- South-East Asia.
+- Western Pacific.
+
+Use internationally recognized geographic classifications where appropriate.
+
+Allow visitors to explore country information by region.
+
+## D. Featured Global Health Topics
+
+Showcase carefully selected health topics, such as:
+
+- Infectious diseases.
+- Noncommunicable diseases.
+- Maternal and child health.
+- Mental health.
+- Nutrition.
+- Environmental health.
+- Immunization.
+- Health systems.
+- Climate and health.
+
+## E. Featured Research
+
+Display selected research publications and reports.
+
+Include:
+
+- Title.
+- Institution or publisher.
+- Publication date.
+- Topic.
+- Abstract or summary.
+- Source link.
+
+## F. Latest Updates
+
+Provide verified public health announcements and relevant news.
+
+Clearly distinguish official institutional announcements from third-party reporting.
+
+## G. Featured Campaigns
+
+Highlight current or relevant global health campaigns.
+
+## H. Educational Resources
+
+Provide pathways to understandable public health learning resources.
+
+## I. Newsletter
+
+If implemented, include a secure, consent-based newsletter subscription.
+
+Do not collect email addresses without a clear explanation of how they will be used.
+
+## J. Footer
+
+Include:
+
+- About.
+- Contact.
+- Privacy.
+- Terms.
+- Accessibility.
+- Data sources.
+- Editorial policy.
+- Medical information disclaimer.
+- Social links.
+- Copyright information.
+
+# 6. GLOBAL HEALTH DASHBOARD
+
+This is one of the most important features.
+
+Build a comprehensive interactive global health dashboard.
+
+The dashboard must allow visitors to understand the state of global health through reliable data.
+
+Include visualizations for:
+
+- Life expectancy.
+- Mortality.
+- Maternal health.
+- Child health.
+- Immunization.
+- Infectious diseases.
+- Noncommunicable diseases.
+- Nutrition.
+- Environmental health.
+- Health system capacity.
+- Healthcare expenditure.
+- Access to health services.
+
+Implement:
+
+- Line charts.
+- Bar charts.
+- Stacked bar charts.
+- Area charts.
+- Geographic maps.
+- Comparison charts.
+- Indicator tables.
+- Trend summaries.
+
+Use Recharts, Apache ECharts, or another appropriate visualization library.
+
+Choose a library based on actual requirements, bundle size, and maintainability.
+
+## Dashboard Filters
+
+Provide:
+
+- Country.
+- Region.
+- Indicator.
+- Year.
+- Time range.
+- Population group, when available.
+- Sex, when available and methodologically appropriate.
+
+Filters must actually change the displayed data.
+
+Do not implement decorative filters that do nothing.
+
+## Indicator Details
+
+Every indicator should have a dedicated information view.
+
+Include:
+
+- Indicator name.
+- Definition.
+- Unit.
+- Latest available value.
+- Historical trend.
+- Country comparison.
+- Reporting period.
+- Data source.
+- Methodology.
+- Limitations.
+- Last updated date.
+
+## Data Quality
+
+Public health statistics can differ depending on definitions, estimation methods, reporting coverage, and publication dates.
+
+Make these distinctions visible.
+
+Never compare incompatible datasets as if they were equivalent.
+
+Do not interpret missing data as zero.
+
+Display unavailable values explicitly.
+
+# 7. INTERACTIVE GLOBAL MAP
+
+Create a sophisticated interactive world map.
+
+This should be a major feature of the platform.
+
+Visitors should be able to:
+
+- Explore countries.
+- Select geographic regions.
+- Open country profiles.
+- Visualize health indicators geographically.
+- Compare selected countries.
+- Identify available data.
+- Filter by health topic.
+- View relevant metadata.
+
+Use a suitable mapping library such as MapLibre GL JS or another lightweight, compatible alternative.
+
+Do not require paid map services unless absolutely necessary.
+
+Consider locally hosted or appropriately licensed geographic data.
+
+The map must:
+
+- Load efficiently.
+- Work responsively.
+- Have accessible alternatives.
+- Support keyboard interaction where practical.
+- Display useful tooltips.
+- Provide clear legends.
+- Distinguish missing values.
+- Use accurate geographic boundaries.
+
+Never imply that a country has zero disease burden simply because data is unavailable.
+
+Use appropriate geographic datasets and respect their licenses.
+
+# 8. COUNTRY HEALTH PROFILES
+
+Build a dedicated country profile system.
+
+Every country should have a structured profile.
+
+Include:
+
+- Country name.
+- Country flag where appropriate.
+- Geographic region.
+- Population data.
+- Life expectancy.
+- Maternal mortality.
+- Under-five mortality.
+- Immunization.
+- Major health indicators.
+- Health expenditure.
+- Health system information.
+- Relevant health challenges.
+- Published reports.
+- Related campaigns.
+- Data sources.
+
+Include historical trends where reliable data exists.
+
+Create country comparison functionality.
+
+Visitors should be able to select multiple countries and compare compatible indicators.
+
+Support:
+
+- Search.
+- Region filtering.
+- Sorting.
+- Pagination.
+- Country detail pages.
+- Comparison views.
+
+Do not assume every country has the same amount of available data.
+
+Build informative missing-data states.
+
+# 9. DISEASES AND HEALTH CONDITIONS DIRECTORY
+
+Build a searchable public health topic directory.
+
+Organize information into appropriate categories.
+
+Examples:
+
+INFECTIOUS DISEASES:
+- Malaria.
+- Tuberculosis.
+- HIV.
+- Cholera.
+- Dengue.
+- Influenza.
+- Measles.
+- Hepatitis.
+- Other relevant infectious diseases.
+
+NONCOMMUNICABLE DISEASES:
+- Cardiovascular diseases.
+- Diabetes.
+- Cancer.
+- Chronic respiratory diseases.
+
+OTHER PUBLIC HEALTH TOPICS:
+- Mental health.
+- Maternal health.
+- Child health.
+- Nutrition.
+- Environmental health.
+- Occupational health.
+- Injury prevention.
+- Substance-use prevention.
+
+Each topic should have a dedicated information page.
+
+Include:
+
+- Overview.
+- Public health significance.
+- Causes and transmission, where applicable.
+- Symptoms and warning signs, where appropriate.
+- Prevention.
+- General health guidance.
+- Global burden.
+- Geographic distribution.
+- Research and reports.
+- Official references.
+- Last reviewed date.
+
+Use carefully reviewed, authoritative information.
+
+Do not invent medical recommendations.
+
+Do not provide unsupported treatment instructions.
+
+Make it clear when information is educational rather than personalized medical advice.
+
+Provide emergency guidance appropriate to the relevant jurisdiction without pretending the platform is an emergency service.
+
+# 10. RESEARCH AND PUBLICATIONS LIBRARY
+
+Create a professional research repository.
+
+This should support:
+
+- Research reports.
+- Scientific publications.
+- Technical documents.
+- Policy briefs.
+- Guidelines.
+- Fact sheets.
+- Statistical reports.
+- Educational materials.
+
+Each publication record should contain:
+
+- Title.
+- Abstract.
+- Author or institution.
+- Publication date.
+- Topic.
+- Geographic relevance.
+- Language.
+- Document type.
+- Source URL.
+- DOI or publication identifier where available.
+- Citation information.
+- Download link where legitimately available.
+
+Implement:
+
+- Search.
+- Filters.
+- Sorting.
+- Pagination.
+- Publication detail pages.
+- Related publications.
+- Citation copying.
+
+Allow PDF viewing or downloading where legally permitted.
+
+Do not upload copyrighted documents without permission.
+
+Prefer linking to official publishers or repositories.
+
+# 11. HEALTH CAMPAIGNS DIRECTORY
+
+Create a campaign discovery platform.
+
+Examples of campaign categories:
+
+- Immunization awareness.
+- Malaria prevention.
+- Mental health awareness.
+- Maternal health.
+- Nutrition.
+- Tobacco control.
+- Antimicrobial resistance.
+- Environmental health.
+- Disease prevention.
+- Community health.
+
+Each campaign should include:
+
+- Campaign title.
+- Organizing institution.
+- Description.
+- Target audience.
+- Geographic coverage.
+- Start date.
+- End date, if applicable.
+- Campaign resources.
+- Official links.
+- Related topics.
+- Campaign images where licensed.
+
+Include campaign search and filtering.
+
+Do not invent active campaigns.
+
+Clearly distinguish historical, upcoming, and currently active campaigns based on verified dates.
+
+# 12. PUBLIC HEALTH NEWS AND UPDATES
+
+Create a structured news and updates center.
+
+Content categories:
+
+- Global health.
+- Disease surveillance.
+- Health policy.
+- Research.
+- Public health emergencies.
+- Health systems.
+- International cooperation.
+- Campaign announcements.
+
+Every item must identify its source.
+
+Include:
+
+- Headline.
+- Summary.
+- Publisher.
+- Publication date.
+- Category.
+- Original article link.
+- Relevant country or region.
+- Verification status where appropriate.
+
+Distinguish between:
+
+1. Official institutional announcements.
+2. Scientific research updates.
+3. Third-party journalism.
+4. Editorial summaries.
+
+Do not automatically treat every news article as verified medical guidance.
+
+Never fabricate news.
+
+# 13. HEALTH EDUCATION AND LEARNING CENTER
+
+Build an accessible educational resource center.
+
+Support:
+
+- Beginner guides.
+- Public health explainers.
+- Infographics.
+- Educational articles.
+- Frequently asked questions.
+- Video resources.
+- Downloadable learning materials.
+- Glossaries.
+
+Create a clear distinction between general educational content and professional clinical guidance.
+
+Organize resources by topic and audience.
+
+Provide readable layouts, accessible illustrations, and citations.
+
+# 14. GLOBAL SEARCH
+
+Implement a powerful global search system.
+
+Search across:
+
+- Countries.
+- Indicators.
+- Diseases.
+- Health topics.
+- Publications.
+- News.
+- Campaigns.
+- Educational resources.
+
+Include:
+
+- Search suggestions.
+- Search history where appropriate.
+- Filters.
+- Relevance-based results.
+- Empty states.
+- Loading states.
+- Error states.
+
+Search must use real indexed content or a properly implemented query system.
+
+Do not create a search interface that only filters a few hardcoded cards.
+
+# 15. AUTHENTICATION AND USER ACCOUNTS
+
+Even if authentication credentials are not currently available, build the application architecture with authentication in mind.
+
+Use a secure, maintainable authentication provider.
+
+Recommended: Supabase Auth.
+
+Implement where configured:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password reset.
+- Session restoration.
+- Protected routes.
+- Account settings.
+- Profile management.
+- Secure session handling.
+
+Consider optional OAuth authentication.
+
+Never hardcode credentials.
+
+Never expose service-role keys.
+
+Never store passwords directly in application tables.
+
+Use the authentication provider's secure mechanisms.
+
+Implement clear authentication states.
+
+If authentication is not configured, the public portal must still work.
+
+Do not block public information behind a login screen.
+
+# 16. USER FEATURES
+
+Build a useful optional user account experience.
+
+Possible functionality:
+
+- Saved articles.
+- Bookmarked publications.
+- Saved countries.
+- Favorite indicators.
+- Saved country comparisons.
+- Recently viewed resources.
+- User preferences.
+- Language preferences.
+- Accessibility preferences.
+
+Ensure public visitors can access public content without creating an account.
+
+Require authentication only for genuinely personal features.
+
+Do not collect unnecessary personal information.
+
+# 17. ADMINISTRATION AND CONTENT MANAGEMENT SYSTEM
+
+This is a critical requirement.
+
+Build a proper administrative interface.
+
+Authorized administrators should be able to manage:
+
+- Countries.
+- Health indicators.
+- Health topics.
+- Research publications.
+- Campaigns.
+- News.
+- Educational resources.
+- Homepage content.
+- Media.
+- Data sources.
+- User roles.
+- Content review status.
+
+Implement:
+
+- Admin dashboard.
+- Create.
+- Read.
+- Update.
+- Delete.
+- Draft status.
+- Published status.
+- Review workflow.
+- Content versioning where appropriate.
+- Audit logs.
+- Search.
+- Filtering.
+- Pagination.
+
+Use role-based access control.
+
+Suggested roles:
+
+PUBLIC:
+Can access public information.
+
+REGISTERED USER:
+Can manage personal saved items and preferences.
+
+EDITOR:
+Can create and edit assigned content.
+
+REVIEWER:
+Can review and approve appropriate content.
+
+ADMINISTRATOR:
+Can manage platform content and authorized users.
+
+SUPER ADMIN:
+Can manage critical platform configuration and privileged administrative operations.
+
+Never rely on hiding admin buttons in the frontend for security.
+
+Enforce permissions on the backend and database.
+
+Restrict privileged actions.
+
+Record important administrative operations in an audit log.
+
+Never expose private administrative information publicly.
+
+# 18. DATABASE DESIGN
+
+Design a real relational database.
+
+Do not store the entire application in one JSON object.
+
+Create properly normalized tables where appropriate.
+
+Suggested entities:
+
+- profiles
+- user_roles
+- countries
+- regions
+- indicators
+- indicator_definitions
+- indicator_observations
+- data_sources
+- data_import_jobs
+- diseases
+- health_topics
+- publications
+- publication_authors
+- campaigns
+- news_articles
+- educational_resources
+- saved_items
+- user_preferences
+- media_assets
+- content_reviews
+- audit_logs
+- newsletter_subscriptions
+
+Define:
+
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Appropriate data types.
+- Timestamps.
+- Data ownership.
+- Referential integrity.
+
+Use migrations.
+
+Provide seed data that is clearly distinguished from real imported data.
+
+Avoid duplicating country records or indicator definitions.
+
+Store units, reporting periods, geographic scope, source attribution, and observation status properly.
+
+Design for future growth without overengineering the first release.
+
+# 19. REAL DATA AND API INTEGRATIONS
+
+This is one of the most important parts of the entire project.
+
+I want the portal to feel real because it uses real information from trustworthy public sources.
+
+Do not invent statistics.
+
+Do not generate fake global health trends.
+
+Do not fill dashboards with arbitrary numbers.
+
+Do not present sample data as live data.
+
+Design a proper data integration layer.
+
+Potential authoritative sources include:
+
+A. WORLD HEALTH ORGANIZATION
+
+Investigate official WHO data services, including the Global Health Observatory and other available official data resources.
+
+B. WORLD BANK
+
+Use relevant World Bank indicators for population, health expenditure, mortality, and related development measures.
+
+C. UNICEF
+
+Investigate relevant child health, immunization, nutrition, and maternal health datasets.
+
+D. UN DATA SOURCES
+
+Use relevant official United Nations statistical resources.
+
+E. OUR WORLD IN DATA
+
+Use appropriate datasets and original source references, respecting licensing and attribution requirements.
+
+F. OFFICIAL NATIONAL HEALTH INSTITUTIONS
+
+Where relevant, provide links to official national health ministries and statistical agencies.
+
+G. PUBMED / NCBI
+
+Investigate appropriate public research discovery interfaces for publication metadata.
+
+H. OFFICIAL PUBLIC HEALTH NEWS SOURCES
+
+Use legitimate official feeds or APIs where available.
+
+Do not assume every source offers a free, unrestricted API.
+
+Investigate actual documentation, rate limits, licensing, availability, attribution requirements, and permitted usage before implementing each integration.
+
+## API INTEGRATION ARCHITECTURE
+
+Create a centralized data provider architecture.
+
+For example:
+
+DataProvider
+  - WHOProvider
+  - WorldBankProvider
+  - UNICEFProvider
+  - ResearchProvider
+  - NewsProvider
+
+Use a consistent internal data model.
+
+External APIs must not be called directly from random frontend components.
+
+Use server-side integration when API keys, credentials, caching, or request protection are required.
+
+Implement:
+
+- Request validation.
+- Response validation.
+- Error handling.
+- Timeouts.
+- Retries with sensible limits.
+- Rate-limit awareness.
+- Caching.
+- Data normalization.
+- Source attribution.
+- Data freshness tracking.
+- Fallback behavior.
+
+Do not overwhelm external services with unnecessary requests.
+
+Use caching to reduce repeated API calls.
+
+Do not fabricate data when a provider fails.
+
+Display the last successful update when appropriate.
+
+Distinguish:
+
+- Live data.
+- Latest published data.
+- Historical data.
+- Imported data.
+- Sample demonstration data.
+
+These are not interchangeable.
+
+## API CREDENTIAL REQUIREMENTS
+
+Before using any service requiring credentials:
+
+1. Identify the service.
+2. Explain why it is needed.
+3. Confirm whether it is free, paid, or usage-limited.
+4. Identify the exact credential or configuration required.
+5. Explain where to obtain it.
+6. Explain where it belongs.
+7. Explain how it must be protected.
+8. Determine whether it is needed for local development or production.
+
+Ask me for API credentials only when genuinely necessary.
+
+Do not invent credentials.
+
+Do not place secrets inside frontend source files.
+
+If a public API does not require authentication, do not invent a requirement for an API key.
+
+# 20. DATA INTEGRITY AND PUBLIC HEALTH TRUST
+
+Because this platform communicates public health information, accuracy is essential.
+
+Implement clear source attribution.
+
+Every statistic should have an identifiable origin.
+
+Every publication should have a source.
+
+Every news item should identify its publisher.
+
+Every health information page should identify authoritative references and its review date.
+
+Provide a data methodology section.
+
+Explain:
+
+- How indicators are defined.
+- What their units mean.
+- What geographic coverage applies.
+- Which reporting years are available.
+- Whether values are estimates or reported observations.
+- Whether the dataset has limitations.
+- When it was last updated.
+
+Do not merge incompatible definitions.
+
+Do not silently replace old observations.
+
+Do not interpret missing values as zero.
+
+Do not claim that a statistic is current merely because it is displayed today.
+
+Display the actual reporting period.
+
+Use appropriate terminology.
+
+Clearly distinguish correlation from causation.
+
+Avoid sensationalist presentation of disease statistics.
+
+Do not create misleading rankings.
+
+Where data quality is uncertain, communicate that uncertainty.
+
+# 21. BACKEND API DESIGN
+
+Implement a documented API architecture.
+
+Possible endpoint groups:
+
+/api/health
+/api/countries
+/api/countries/:code
+/api/countries/compare
+/api/indicators
+/api/indicators/:id
+/api/observations
+/api/diseases
+/api/topics
+/api/publications
+/api/campaigns
+/api/news
+/api/resources
+/api/search
+/api/user
+/api/bookmarks
+/api/admin
+/api/data-sources
+
+Use consistent HTTP methods and status codes.
+
+Implement:
+
+- Request validation.
+- Authentication where required.
+- Authorization where required.
+- Pagination.
+- Filtering.
+- Sorting.
+- Rate limiting.
+- Error handling.
+- Response consistency.
+
+Document the endpoints.
+
+Do not expose internal database structures unnecessarily.
+
+# 22. SECURITY — HIGHEST PRIORITY
+
+Treat security as a fundamental architectural requirement.
+
+Do not postpone security until the end.
+
+## Secrets
+
+- Never hardcode passwords.
+- Never hardcode API keys.
+- Never expose private tokens.
+- Never expose database service credentials.
+- Never expose Supabase service-role keys.
+- Never expose administrative secrets.
+- Never commit .env files.
+- Never place server secrets in VITE_ environment variables.
+- Never include private credentials in frontend bundles.
+
+Create a comprehensive .env.example with placeholder variable names and explanations only.
+
+## Authentication
+
+- Use a trusted authentication implementation.
+- Verify sessions correctly.
+- Protect privileged endpoints.
+- Implement role-based permissions.
+- Prevent unauthorized role escalation.
+- Secure password reset flows.
+- Use proper email verification where configured.
+
+## Database
+
+- Enforce Row Level Security where supported.
+- Restrict user-owned records.
+- Prevent unauthorized reads.
+- Prevent unauthorized writes.
+- Protect administrative tables.
+- Use least-privilege access.
+- Avoid overly permissive policies.
+
+## Backend
+
+- Validate all input.
+- Sanitize appropriate content.
+- Use secure HTTP headers.
+- Implement rate limiting.
+- Configure CORS deliberately.
+- Protect against injection attacks.
+- Protect against cross-site scripting.
+- Prevent insecure direct object references.
+- Protect file upload endpoints.
+- Use safe error responses.
+- Prevent accidental information disclosure.
+
+## File Storage
+
+- Validate MIME types.
+- Validate file size.
+- Use safe filenames.
+- Restrict upload permissions.
+- Prevent unauthorized document access.
+- Use signed URLs for private assets.
+- Avoid accepting executable uploads unnecessarily.
+
+## Administrative Security
+
+- Enforce backend permissions.
+- Audit privileged operations.
+- Prevent unauthorized publishing.
+- Prevent unauthorized user management.
+- Protect administrative configuration.
+
+## Infrastructure
+
+- Use HTTPS.
+- Configure security headers.
+- Keep dependencies updated.
+- Run dependency vulnerability checks.
+- Keep secrets in deployment environment settings.
+- Separate development and production configurations.
+
+Create a practical security checklist.
+
+Do not claim the application is completely secure simply because these features were implemented.
+
+Identify remaining security risks honestly.
+
+# 23. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+Make the application as lightweight and fast as reasonably possible without compromising functionality or design quality.
+
+This is a major priority.
+
+The website should not make visitors wait unnecessarily.
+
+Optimize the entire system.
+
+## Frontend
+
+- Code splitting.
+- Lazy loading.
+- Route-based loading.
+- Tree shaking.
+- Efficient component rendering.
+- Proper query caching.
+- Image optimization.
+- Font optimization.
+- Responsive images.
+- Bundle analysis.
+- Minimal unnecessary dependencies.
+
+## Backend
+
+- Efficient database queries.
+- Pagination.
+- Proper indexing.
+- Caching.
+- Request deduplication where useful.
+- Connection management.
+- Appropriate timeouts.
+- Efficient serialization.
+
+## Data Visualization
+
+- Do not render huge datasets unnecessarily.
+- Aggregate data appropriately.
+- Use pagination or sampling where suitable.
+- Lazy-load complex charts.
+- Avoid excessive animation.
+- Use responsive chart containers.
+
+## Mapping
+
+- Load geographic data efficiently.
+- Avoid unnecessarily detailed boundaries at low zoom levels.
+- Load map layers when needed.
+- Avoid excessive markers.
+- Optimize map interactions.
+
+## Media
+
+- Prefer WebP and AVIF where supported.
+- Use optimized SVG for appropriate illustrations.
+- Compress PDF previews and images where possible.
+- Use lazy loading.
+- Avoid enormous background videos.
+
+## Performance Targets
+
+Aim for:
+
+- Strong Core Web Vitals.
+- Fast initial content rendering.
+- Smooth interaction.
+- Efficient memory usage.
+- Low JavaScript bundle overhead.
+- Good performance on ordinary laptops and mobile devices.
+
+Use Lighthouse and real browser profiling.
+
+Do not claim arbitrary performance scores without measuring them.
+
+# 24. RESPONSIVE DESIGN
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Smartphone.
+
+Design every page intentionally for each screen size.
+
+Desktop should use the available space intelligently.
+
+Mobile should prioritize readability, useful navigation, compact data displays, and accessible interactions.
+
+Tables must have a practical mobile presentation.
+
+Charts must resize appropriately.
+
+Maps must remain usable.
+
+Forms must remain easy to complete.
+
+Avoid horizontal overflow.
+
+Test multiple viewport sizes.
+
+# 25. ACCESSIBILITY
+
+Follow WCAG 2.2 AA as a target.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus.
+- Accessible menus.
+- Appropriate ARIA.
+- Proper form labels.
+- Error announcements.
+- Sufficient color contrast.
+- Reduced motion.
+- Screen reader compatibility.
+- Accessible chart summaries.
+- Text alternatives for visual data.
+- Accessible data tables.
+
+Never communicate a data difference using color alone.
+
+Do not make the map the only way to access country information.
+
+Provide equivalent lists and tables.
+
+Make the website usable without a mouse.
+
+# 26. INTERNATIONALIZATION
+
+The platform is intended for a global audience.
+
+Design the architecture to support multiple languages.
+
+Start with English.
+
+Make it possible to add additional languages without rewriting every component.
+
+Prepare:
+
+- Translation dictionaries.
+- Language selector.
+- Locale-aware dates.
+- Number formatting.
+- Appropriate text direction support.
+- RTL readiness.
+
+Do not machine-translate sensitive public health content and publish it without appropriate review.
+
+# 27. ADMIN CONTENT WORKFLOW
+
+Build a reliable publishing workflow.
+
+Content should support statuses such as:
+
+- Draft.
+- Pending review.
+- Approved.
+- Published.
+- Archived.
+
+Implement appropriate permission checks.
+
+Where appropriate, require editorial review before publishing health information.
+
+Provide content metadata:
+
+- Author.
+- Reviewer.
+- Publication date.
+- Last modified date.
+- Review date.
+- References.
+- Source.
+
+For important public health information, make it possible to record when content was reviewed and by whom.
+
+Do not imply clinical review has happened if it has not.
+
+# 28. DATA IMPORT AND SYNCHRONIZATION
+
+Create a system for importing and updating datasets.
+
+Potential mechanisms:
+
+- Scheduled synchronization.
+- Manual administrative import.
+- CSV import.
+- Validated JSON import.
+- External API synchronization.
+
+Implement:
+
+- Import validation.
+- Duplicate detection.
+- Error reporting.
+- Import logs.
+- Update timestamps.
+- Source tracking.
+- Data quality checks.
+- Safe rollback strategy where feasible.
+
+Never overwrite valid existing records with malformed imports.
+
+Never allow an incomplete external response to silently destroy existing data.
+
+If automated scheduling requires a paid hosting feature or external service, make the architecture configurable and document alternatives.
+
+# 29. LEGAL, PRIVACY AND CONTENT GOVERNANCE
+
+Create appropriate initial legal and governance documents.
+
+Include:
+
+- Privacy Policy.
+- Terms of Use.
+- Cookie Policy where relevant.
+- Accessibility Statement.
+- Editorial Policy.
+- Data Sources and Attribution Policy.
+- Medical Information Disclaimer.
+- Contact and Correction Policy.
+
+These documents must be clearly identified as drafts requiring appropriate legal and institutional review before official use.
+
+Do not claim affiliation with WHO, UNICEF, or any other international organization.
+
+Do not use their branding in a way that implies endorsement.
+
+Do not present the portal as an official government or international institution.
+
+# 30. TESTING
+
+Testing is mandatory.
+
+Write actual tests.
+
+Use appropriate tools such as:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+- API integration tests.
+- Database policy tests where practical.
+
+Test:
+
+- Application initialization.
+- Routing.
+- Navigation.
+- Authentication.
+- Authorization.
+- Database access.
+- Country profiles.
+- Indicator retrieval.
+- Filtering.
+- Country comparison.
+- Search.
+- Publications.
+- Campaigns.
+- News.
+- Content management.
+- File uploads.
+- API failures.
+- Empty states.
+- Loading states.
+- Validation.
+- Responsive layouts.
+- Accessibility.
+- Production builds.
+
+Test both configured and unconfigured service states.
+
+Verify that public pages remain functional when authentication or optional APIs are unavailable.
+
+Fix discovered errors.
+
+Do not remove tests to make the build pass.
+
+Do not disable type checking.
+
+Do not conceal errors with broad exception handling.
+
+Do not claim that something passed unless it was actually tested.
+
+# 31. GITHUB AND SOURCE CODE QUALITY
+
+The project must be ready to push to GitHub.
+
+Create:
+
+- README.md.
+- .gitignore.
+- LICENSE.
+- .env.example.
+- Proper package scripts.
+- Clear installation instructions.
+- Development instructions.
+- Production build instructions.
+- API documentation.
+- Database setup documentation.
+- Deployment instructions.
+- Security documentation.
+
+Use clean, idiomatic, maintainable code.
+
+Use TypeScript properly.
+
+Avoid unnecessary any types.
+
+Avoid enormous components.
+
+Avoid duplicated business logic.
+
+Avoid unnecessary abstraction.
+
+Avoid excessive dependencies.
+
+Avoid circular dependencies.
+
+Avoid dead code.
+
+Avoid placeholder implementations disguised as complete functionality.
+
+Use clear naming conventions.
+
+Keep frontend, backend, database, services, and shared types organized.
+
+Do not hardcode:
+
+- API endpoints across random components.
+- Credentials.
+- User roles.
+- Country datasets.
+- Indicator values.
+- Navigation definitions.
+- Repeated content.
+- Deployment URLs.
+- Environment-specific settings.
+
+Use centralized configuration and database-backed content where appropriate.
+
+Hardcoded source-code constants are acceptable for stable application configuration, such as route identifiers and type definitions. Actual content and variable operational data must not be scattered throughout components.
+
+# 32. VS CODE AND LOCAL DEVELOPMENT EXPERIENCE
+
+I must be able to open the project in Visual Studio Code and start working without unnecessary difficulty.
+
+Provide a reliable local development setup.
+
+Requirements:
+
+- Clear prerequisites.
+- Simple installation.
+- Predictable environment configuration.
+- Database setup instructions.
+- Migration commands.
+- Seed commands.
+- Development scripts.
+- Build scripts.
+- Test scripts.
+- Lint scripts.
+- Type-check scripts.
+
+Where possible, use a simple command such as:
+
+npm install
+npm run dev
+
+If a database or additional service is required, clearly explain the setup.
+
+Provide an offline or demo mode where practical so that the frontend can be explored before external services are configured.
+
+If Docker is genuinely beneficial, provide an optional Docker setup.
+
+Do not make Docker mandatory without a strong reason.
+
+The local development experience must be predictable.
+
+# 33. VERCEL AND NETLIFY DEPLOYMENT
+
+Make the application deployment-friendly.
+
+Vercel is the preferred deployment target.
+
+Netlify should also be supported wherever the selected architecture allows it.
+
+Important:
+
+Do not assume that a traditional persistent Express server can be deployed as a normal static website.
+
+Choose a compatible deployment architecture.
+
+For Vercel:
+
+- Configure appropriate build settings.
+- Configure serverless functions if required.
+- Configure environment variables.
+- Configure routing.
+- Configure headers.
+- Verify API routes.
+
+For Netlify:
+
+- Configure the correct build command.
+- Configure the publish directory.
+- Configure serverless functions or compatible backend services.
+- Configure redirects.
+- Configure environment variables.
+- Configure security headers.
+
+If the frontend and backend are deployed separately, document both deployment processes.
+
+Ensure database configuration is independent of the frontend host.
+
+Provide a clear deployment guide.
+
+Test production builds before declaring deployment readiness.
+
+# 34. API AND SERVICE DISCOVERY
+
+Before finalizing implementation, identify all external services that would materially improve the application.
+
+For every proposed API or service, provide:
+
+- Service name.
+- Purpose.
+- Official documentation.
+- Whether it is free or paid.
+- Whether registration is required.
+- Whether an API key is needed.
+- Rate limits.
+- Licensing requirements.
+- Whether it can be used directly from the browser.
+- Whether server-side access is required.
+
+Do not use paid services unnecessarily.
+
+Prefer reliable public datasets and free official sources where their terms allow.
+
+If an API key is needed, ask me for it at the appropriate point.
+
+Do not stop building the rest of the application just because an optional API credential is unavailable.
+
+Build an integration adapter and continue with a transparent demo mode.
+
+# 35. COMPLETE PROJECT DELIVERABLES
+
+The final deliverable must include a complete working project.
+
+Do not deliver only screenshots, mockups, architectural diagrams, or disconnected code examples.
+
+Deliver:
+
+1. Complete frontend.
+2. Complete backend or compatible serverless architecture.
+3. Database schema.
+4. Database migrations.
+5. Seed scripts.
+6. Authentication architecture.
+7. Role-based access control.
+8. Admin dashboard.
+9. API integrations and adapters.
+10. Data normalization.
+11. Global dashboard.
+12. Interactive map.
+13. Country profiles.
+14. Diseases directory.
+15. Research library.
+16. Campaigns directory.
+17. News center.
+18. Education center.
+19. Global search.
+20. User features.
+21. Privacy and legal draft pages.
+22. Security configurations.
+23. Testing suite.
+24. Production configuration.
+25. GitHub documentation.
+26. Vercel deployment configuration.
+27. Netlify deployment configuration.
+28. Comprehensive README.
+29. .gitignore.
+30. LICENSE.
+31. .env.example.
+
+Implement as much of this as possible directly in the project.
+
+Do not merely describe how something could be implemented.
+
+# 36. FINAL README REQUIREMENTS
+
+Write an exceptionally comprehensive README.md.
+
+It must include:
+
+- Project introduction.
+- Product vision.
+- Feature list.
+- Screenshots section.
+- Technology stack.
+- Architecture overview.
+- Project structure.
+- Prerequisites.
+- Installation.
+- Environment variables.
+- Local development.
+- Database configuration.
+- Migrations.
+- Seed data.
+- Authentication setup.
+- External API configuration.
+- Data sources.
+- Data attribution.
+- API documentation.
+- Testing.
+- Linting.
+- Type checking.
+- Production build.
+- Vercel deployment.
+- Netlify deployment.
+- Security considerations.
+- Troubleshooting.
+- Known limitations.
+- Future roadmap.
+- Contribution guidelines.
+- License.
+
+The README must accurately describe what has actually been implemented.
+
+Do not document nonexistent features as completed.
+
+# 37. FINAL QUALITY STANDARD
+
+The completed product should meet the following expectations:
+
+DESIGN:
+Beautiful, institutional, modern, original, and consistent.
+
+FUNCTIONALITY:
+All visible controls must work.
+
+DATA:
+Real, attributable, traceable, and appropriately contextualized.
+
+BACKEND:
+Properly structured, validated, and maintainable.
+
+DATABASE:
+Relational, secure, indexed, and migration-based.
+
+AUTHENTICATION:
+Secure and correctly integrated.
+
+ADMINISTRATION:
+Functional content management and authorization.
+
+SECURITY:
+Designed around least privilege and protection of private information.
+
+PERFORMANCE:
+Lightweight, responsive, and efficiently optimized.
+
+ACCESSIBILITY:
+Designed to be usable by a broad international audience.
+
+RESPONSIVENESS:
+Excellent on phones, tablets, laptops, and desktops.
+
+RELIABILITY:
+Graceful loading, error handling, and fallback behavior.
+
+DEPLOYMENT:
+Prepared for local development, GitHub, Vercel, and Netlify.
+
+DOCUMENTATION:
+Complete, accurate, and easy to follow.
+
+There must be no intentionally unfinished visible buttons, fake charts, fake statistics, broken links, exposed secrets, or misleading data labels.
+
+# 38. AUTONOMOUS ENGINEERING INSTRUCTIONS
+
+I want you to make intelligent technical and creative decisions independently.
+
+Do not repeatedly ask me to choose between technologies when you can make a professionally justified decision.
+
+However, ask me when a decision requires information or access that only I can provide.
+
+Examples:
+
+- API credentials.
+- Email service credentials.
+- Domain name.
+- Institutional branding.
+- Real organization ownership information.
+- Production deployment secrets.
+
+If a service needs an API key, tell me exactly why and where to obtain it.
+
+Never wait for an optional API key before building unrelated functionality.
+
+If you cannot access the internet or an external API from your environment, do not pretend that you verified its current documentation. Implement the integration boundary and clearly report what remains to be verified.
+
+Do not sacrifice working functionality to achieve visual polish.
+
+Do not sacrifice data integrity for impressive dashboards.
+
+Do not sacrifice security for convenience.
+
+Do not sacrifice performance for unnecessary animations.
+
+Do not sacrifice maintainability for excessive abstraction.
+
+# 39. IMPORTANT EXECUTION INSTRUCTION: BUILD THE COMPLETE PRODUCT
+
+This time, I am explicitly requesting a single comprehensive build rather than a sequence of approval-based phases.
+
+Do not stop after presenting a proposal.
+
+Do not only produce Phase 1.
+
+Do not ask me to approve every subsequent development phase.
+
+Think through the architecture, make the best technical decisions, and proceed to implement the complete application in the available environment.
+
+Take as much time as necessary within the available execution limits.
+
+Before implementation, inspect the existing workspace and understand its current structure.
+
+If the workspace is empty, initialize the project correctly.
+
+If files already exist, preserve useful working functionality and avoid destructive changes.
+
+Build the application in logical internal stages, but continue through all of them without waiting for my approval.
+
+If you reach an actual limitation, explain it honestly and implement the best working alternative.
+
+Do not output a massive collection of disconnected code snippets when you can create and organize the actual project files.
+
+Use available tools to create files, run commands, inspect results, execute tests, and fix problems.
+
+After implementing each major internal stage:
+
+1. Run the relevant checks.
+2. Fix discovered problems.
+3. Verify the functionality.
+4. Continue to the next stage.
+
+Do not stop at an attractive landing page.
+
+Do not stop at a frontend prototype.
+
+Do not stop at a database schema.
+
+Complete the application as far as the available environment allows.
+
+# 40. FINAL ACCEPTANCE CRITERIA
+
+I consider this project successfully delivered only when:
+
+- The application runs locally.
+- The frontend builds successfully.
+- The backend or serverless architecture is implemented.
+- The database schema is provided.
+- Migrations are provided.
+- Authentication is implemented or fully integration-ready.
+- Public content works without authentication.
+- The global health dashboard works.
+- Country profiles work.
+- Indicator filtering works.
+- Country comparison works.
+- The global map works or has a functional alternative.
+- Research pages work.
+- Health topic pages work.
+- Campaign pages work.
+- News pages work.
+- Search works.
+- The administrative architecture is implemented.
+- Permissions are enforced beyond the frontend.
+- API integrations are properly structured.
+- Demo data is clearly distinguished from genuine data.
+- Missing API credentials do not break the application.
+- Security-sensitive values are not exposed.
+- Mobile layouts work.
+- Accessibility has been tested.
+- Performance has been checked.
+- The production build succeeds.
+- Deployment configuration is provided.
+- GitHub documentation is complete.
+- README instructions are accurate.
+- Known limitations are disclosed.
+
+Do not claim zero bugs or absolute security. Those cannot honestly be guaranteed. Instead, work systematically to eliminate discovered defects, validate the application, and document any remaining risks.
+
+# YOUR FINAL MISSION
+
+Build a serious, globally useful, professionally engineered public health information platform.
+
+I want it to look like a product that could realistically serve an international audience.
+
+I want the code to be clean enough for another professional developer to understand, maintain, extend, and contribute to.
+
+I want the architecture to support future authentication, additional data providers, more countries, more health indicators, additional languages, larger datasets, and more advanced analytics without requiring the entire application to be rewritten.
+
+I want the project to be easy to open in VS Code, run locally, push to GitHub, and deploy.
+
+I want excellent design, but real functionality is more important than appearances.
+
+I want genuine data wherever available, transparent demonstration data where it is not, and no misleading public health claims.
+
+Take the time to think deeply, choose carefully, implement thoroughly, test repeatedly, and deliver the best possible finished product.
+
+BEGIN NOW. BUILD THE COMPLETE APPLICATION.
